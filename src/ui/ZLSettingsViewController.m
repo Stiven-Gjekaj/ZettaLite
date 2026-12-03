@@ -487,7 +487,7 @@ typedef NS_ENUM(NSInteger, ZLSettingsRow) {
 }
 
 - (NSString *)tableView:(UITableView *)tableView titleForFooterInSection:(NSInteger)section {
-    return @"ZettaLite is free software under the MIT licence. It uses FFmpeg (LGPL 2.1), dav1d (BSD), mbedTLS "
+    return @"ZettaLite is under the CC BY-NC 4.0 licence. It uses FFmpeg (LGPL 2.1), dav1d (BSD), mbedTLS "
            @"(Apache 2.0), the Mozilla root certificates (MPL 2.0), and the Karla font (OFL).";
 }
 
