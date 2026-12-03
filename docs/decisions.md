@@ -17,7 +17,8 @@ Each entry gives the reason. The owner made these choices on 2026-10-16.
 - **The app comes with no sources.**
   It is the same as ZettaStream, for the same legal reason. Home shows "Add a
   source in Settings" until you add one.
-- **The repository is public.** The licence is MIT.
+- **The repository is public.** The licence is CC BY-NC 4.0. The owner changed it
+  from MIT on 2026-12-03.
 
 ## Identity
 
@@ -100,7 +101,7 @@ HEVC, VP9, or AV1. RetroTube tested this on the same phone.
   It reads MKV, WebM, MP4, fragmented MP4, MPEG-TS, and DASH (`.mpd`).
   Writing new decoders for HEVC, VP9, AC3, and DTS would take years.
 - **FFmpeg is LGPL only.** The build has no `--enable-gpl`. It ships as a
-  dylib inside the app, so that the MIT licence of the app stays clean. All
+  dylib inside the app, so that the licence of the app stays clean. All
   native decoders and demuxers of FFmpeg are LGPL.
 - **The version is 7.1.** If the armv7 build blocks, use 6.0. ffmpeg-kit 6.0
   shows that 6.0 builds for armv7 iOS. `config.h` must not use symbols that
