@@ -17,8 +17,8 @@ Each entry gives the reason. The owner made these choices on 2026-10-16.
 - **The app comes with no sources.**
   It is the same as ZettaStream, for the same legal reason. Home shows "Add a
   source in Settings" until you add one.
-- **The repository is public.** The licence is CC BY-NC 4.0. The owner changed it
-  from MIT on 2026-12-03.
+- **The repository is public.** The licence is GPL-3.0-or-later. The owner changed it
+  from MIT on 2026-12-07.
 
 ## Identity
 

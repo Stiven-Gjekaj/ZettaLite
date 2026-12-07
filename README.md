@@ -11,7 +11,7 @@ _Native UIKit, FFmpeg on the phone, HTTP streams only_
 ![Objective-C](https://img.shields.io/badge/objective--c-3a3f47?style=for-the-badge)
 ![FFmpeg](https://img.shields.io/badge/ffmpeg-7.1-007808?style=for-the-badge&logo=ffmpeg&logoColor=ffffff)
 ![Cydia](https://img.shields.io/badge/cydia-6d83a2?style=for-the-badge)
-[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-3a3f47?style=for-the-badge)](LICENSE)
+[![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-3a3f47?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/ZettaLite?style=for-the-badge&label=release&color=16181c)](https://github.com/Stiven-Gjekaj/ZettaLite/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
@@ -223,7 +223,7 @@ them and for what you watch.
 
 ## Licence
 
-CC BY-NC 4.0. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). The app includes FFmpeg (LGPL 2.1), dav1d
+GPL-3.0-or-later. Each copy and fork must keep this licence and publish its source. See [LICENSE](LICENSE). The app includes FFmpeg (LGPL 2.1), dav1d
 (BSD 2-Clause), mbedTLS (Apache 2.0), and the Mozilla root certificates
 (MPL 2.0). See [docs/architecture.md](docs/architecture.md#third-party-code).
 The Karla font is under the SIL Open Font License, in
