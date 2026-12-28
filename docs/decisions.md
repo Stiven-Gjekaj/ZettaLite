@@ -48,6 +48,11 @@ Each entry gives the reason. The owner made these choices on 2026-10-16.
   mbedTLS 3.6 speaks TLS 1.2 with AES-GCM and ChaCha20. It checks each
   certificate against the Mozilla root list in `resources/cacert.pem`. So a
   Let's Encrypt certificate passes with no question.
+- **mbedTLS has its thread locks on.** The connections run on many threads
+  and share one random generator. With no locks, two threads can get the same
+  random bytes, or free the same memory and stop the app. `scripts/mbedtls.sh`
+  builds the library again when `src/tls/` changes, because the locks change
+  the size of its structures.
 - **A certificate that fails the check needs the consent of the user.** The
   app asks one time for each host before it trusts that host. The app never
   trusts all hosts silently.
