@@ -12,9 +12,7 @@ OUT="$ROOT/build/tests"
 FFMPEG="$ROOT/build/ffmpeg"
 TLS="$ROOT/build/mbedtls"
 mkdir -p "$OUT"
-if [ ! -f "$TLS/mac/libmbedtls.a" ]; then
-    "$ROOT/scripts/mbedtls.sh" >/dev/null
-fi
+"$ROOT/scripts/mbedtls.sh" >/dev/null
 # The tests find the root certificates next to the test program.
 cp "$ROOT/resources/cacert.pem" "$OUT/"
 CORE=$(ls "$ROOT"/src/core/*.m 2>/dev/null || true)

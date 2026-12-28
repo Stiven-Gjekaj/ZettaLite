@@ -10,9 +10,7 @@ TLS="$ROOT/build/mbedtls"
 if [ ! -f "$FFMPEG/lib/libzlffmpeg.dylib" ]; then
     "$ROOT/scripts/ffmpeg.sh" >/dev/null
 fi
-if [ ! -f "$TLS/ios/libmbedtls.a" ]; then
-    "$ROOT/scripts/mbedtls.sh" >/dev/null
-fi
+"$ROOT/scripts/mbedtls.sh" >/dev/null
 rm -rf "$APP"
 mkdir -p "$APP"
 
