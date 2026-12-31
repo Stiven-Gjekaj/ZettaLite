@@ -12,7 +12,7 @@ _Native UIKit, FFmpeg on the phone, HTTP streams only_
 ![FFmpeg](https://img.shields.io/badge/ffmpeg-7.1-007808?style=for-the-badge&logo=ffmpeg&logoColor=ffffff)
 ![Cydia](https://img.shields.io/badge/cydia-6d83a2?style=for-the-badge)
 [![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-3a3f47?style=for-the-badge)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/ZettaLite?style=for-the-badge&label=release&color=16181c)](https://github.com/Stiven-Gjekaj/ZettaLite/releases/latest)
+[![Release](https://img.shields.io/github/v/release/ZeroWarnings/ZettaLite?style=for-the-badge&label=release&color=16181c)](https://github.com/ZeroWarnings/ZettaLite/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
 <p align="center">
@@ -56,7 +56,7 @@ _Native UIKit, FFmpeg on the phone, HTTP streams only_
 
 ## Overview
 
-**ZettaLite** brings [ZettaStream](https://github.com/Stiven-Gjekaj/ZettaStream)
+**ZettaLite** brings [ZettaStream](https://github.com/ZeroWarnings/ZettaStream)
 to an iPhone 4S with iOS 6.1.3. It reads Stremio addons, IPTV playlists, and
 single media links, and it plays their HTTP streams. It looks like the other
 apps of iOS 6, in black with an amber accent and the Karla font.
@@ -100,7 +100,7 @@ Version 1.0.0 was checked on an iPhone 4S with iOS 6.1.3.
 You need an iPhone, iPod touch, or iPad with iOS 6 and a jailbreak.
 
 1. Download the `.deb` file from the
-   [latest release](https://github.com/Stiven-Gjekaj/ZettaLite/releases/latest).
+   [latest release](https://github.com/ZeroWarnings/ZettaLite/releases/latest).
 2. Copy it to the phone, for example with `scp` to `/tmp/`.
 3. On the phone, as root: `dpkg -i /tmp/io.github.stivengjekaj.zettalite_*.deb`.
 
